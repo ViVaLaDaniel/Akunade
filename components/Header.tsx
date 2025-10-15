@@ -7,9 +7,9 @@ const Header = () => {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 bg-light-sand shadow-md">
+    <header className="sticky top-0 z-50 bg-white/30 backdrop-blur-md shadow-lg border-b border-white/20">
       <div className="container mx-auto px-6 py-3 flex justify-between items-center">
-        <Link href="/" className="text-2xl font-bold text-gray-800">
+        <Link href="/" className="text-2xl font-bold text-gray-900">
           Kinder Bubbe
         </Link>
         <div className="hidden md:flex items-center space-x-6">

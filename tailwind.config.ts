@@ -16,6 +16,9 @@ const config: Config = {
         'light-turquoise': '#B5EAF7',
         'light-sand': '#F8E6CE',
       },
+      boxShadow: {
+        'kinder-glow': '0 0 15px rgba(193, 163, 255, 0.7), 0 0 5px rgba(255, 255, 255, 0.5)',
+      },
       backgroundImage: {
         "gradient-radial": "radial-gradient(var(--tw-gradient-stops))",
         "gradient-conic":

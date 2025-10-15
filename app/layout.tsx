@@ -4,6 +4,7 @@ import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import AnimationWrapper from "@/components/AnimationWrapper";
+import FloatingActionButton from "@/components/FloatingActionButton";
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -19,12 +20,13 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${inter.className} bg-warm-yellow`}>
+      <body className={`${inter.className}`}>
         <Header />
         <main>
           <AnimationWrapper>{children}</AnimationWrapper>
         </main>
         <Footer />
+        <FloatingActionButton />
       </body>
     </html>
   );
